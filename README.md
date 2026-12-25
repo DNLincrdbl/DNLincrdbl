@@ -11,5 +11,8 @@ I work with IT systems and build software, from web projects to native Mac apps.
 A fast launcher for macOS with a built-in terminal, live window previews and system stats. Written in Swift.
 
 <a href="https://github.com/DNLincrdbl/snapdash">
-  <img src="assets/snapdash.jpg" width="100%" alt="Snapdash on a MacBook Pro in the dark">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/snapdash-dark.webp">
+    <img src="assets/snapdash-light.webp" width="100%" alt="Snapdash on a MacBook Pro in the dark">
+  </picture>
 </a>
